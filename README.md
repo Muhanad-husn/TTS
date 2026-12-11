@@ -174,6 +174,6 @@ Audio-prompt based TTS models like Pocket-TTS can "swallow" the first word into 
 - [rhasspy/wyoming](https://github.com/rhasspy/wyoming) — the Wyoming voice assistant protocol
 
 ## 📅 Release Status
-- **⏳ Last Build On**: 2026-12-10 12:24:18 UTC
-- **🔄 Last Run**: 2026-12-10 12:24:18 UTC
-- **Last Upstream SHA**: null
+- **⏳ Last Build On**: 2026-12-11 13:05:13 UTC
+- **🔄 Last Run**: 2026-12-11 13:05:13 UTC
+- **Last Upstream SHA**: e6d97d446bb145d0f188088e8f589753354ffe09
