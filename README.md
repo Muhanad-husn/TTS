@@ -175,5 +175,5 @@ Audio-prompt based TTS models like Pocket-TTS can "swallow" the first word into 
 
 ## 📅 Release Status
 - **⏳ Last Build On**: 2026-12-23 04:19:13 UTC
-- **🔄 Last Run**: 2026-12-24 04:26:44 UTC
+- **🔄 Last Run**: 2026-12-25 04:05:23 UTC
 - **Last Upstream SHA**: 796abfa0037a4172e9334566b3cfbf6df8eec240
